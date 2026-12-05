@@ -1,0 +1,46 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Private credentials
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# Private databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sql
+
+# Private datasets
+data/*
+!data/models.joblib
+!data/sample_transactions.csv
+
+# Generated reports and logs
+*.pdf
+*.log
+reports/
+uploads/
+
+# IDE settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
